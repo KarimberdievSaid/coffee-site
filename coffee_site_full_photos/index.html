@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brew & Bean — Кофейня</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <span>Brew & Bean</span>
+          <small>городская кофейня</small>
+        </div>
+      </a>
+
+      <nav class="navlinks" aria-label="Навигация">
+        <a href="index.html" aria-current="page">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас & контакты</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn" href="about.html#contact"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v2M17 3v2M4 8h16M6 5h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Забронировать</a>
+        <a class="btn primary" href="menu.html">Смотреть меню <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <button class="burger" data-burger aria-label="Открыть меню">
+        ☰
+      </button>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <div class="inner">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас & контакты</a>
+        <a class="primary" href="about.html#contact">Забронировать</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="hero">
+    <section class="card hero-left">
+      <div class="pill"><span class="badge-dot" aria-hidden="true"></span><span><b>Сегодня:</b> -10% на второй напиток до 12:00</span></div>
+      <h1>Кофе, который делает день лучше</h1>
+      <p class="muted">Спешелти зёрна, авторские напитки и свежая выпечка каждый день. 5 минут от центра — удобно зайти по пути.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="menu.html">Посмотреть меню <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#contact">Как нас найти</a>
+      </div>
+      <div class="hero-stats" aria-label="Ключевые факты">
+        <div class="stat"><b>3–5 мин</b><span>среднее время приготовления</span></div>
+        <div class="stat"><b>С 8:00</b><span>по будням открыты рано</span></div>
+        <div class="stat"><b>Wi‑Fi</b><span>и розетки для работы</span></div>
+      </div>
+    </section>
+
+    <aside class="card hero-right">
+      
+        <div class="hero-visual" aria-label="Фото кофе">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" alt="Чашка кофе" style="width:100%;height:100%;object-fit:cover;border-radius:16px">
+        
+        <div class="steam"></div>
+        <div class="steam"></div>
+        <div class="steam"></div>
+        <div class="cup" aria-hidden="true"></div>
+      </div>
+      <div class="card hero-mini">
+        <div class="row">
+          <b><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.1L18.8 21 12 16.9 5.2 21l2.3-7.9L2 9h7l3-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Хит недели</b>
+          <small class="muted">320 ₽</small>
+        </div>
+        <div class="muted">Раф ванильный — нежный, сливочный, с лёгкой карамельной нотой.</div>
+        <div class="row" style="margin-top:6px">
+          <span class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l1.2 4.2L17 8l-3.8 1.8L12 14l-1.2-4.2L7 8l3.8-1.8L12 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Без очередей</span>
+          <span class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h9a0 0 0 0 1 0 0v6a4 4 0 0 1-4 4H6a0 0 0 0 1 0 0V8zM15 10h2a2 2 0 0 1 0 4h-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Спешелти</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>О кофейне</h2>
+      <div class="pill"><span class="badge-dot" aria-hidden="true"></span><span class="muted">Уютно • Быстро • Вкусно</span></div>
+    </div>
+    <div class="card" style="padding:16px">
+      <p style="margin:0" class="muted"><b style="color:var(--primary)">Brew & Bean</b> — городская кофейня с фокусом на качество: спешелти зерно, бережная обжарка и бариста, которые подбирают вкус под настроение.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Почему выбирают нас</h2>
+      <a class="btn" href="about.html">Подробнее <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="grid-4">
+      <div class="card feature">
+        <div class="top"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h9a0 0 0 0 1 0 0v6a4 4 0 0 1-4 4H6a0 0 0 0 1 0 0V8zM15 10h2a2 2 0 0 1 0 4h-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="kicker">Спешелти зёрна</div><div class="muted" style="font-size:13px">обжарка каждую неделю</div></div></div>
+        <p>Стабильный вкус и чистый профиль — от эспрессо до фильтра.</p>
+      </div>
+      <div class="card feature">
+        <div class="top"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="kicker">Быстро с собой</div><div class="muted" style="font-size:13px">3–5 минут</div></div></div>
+        <p>Оптимизированный бар — минимум ожидания в час пик.</p>
+      </div>
+      <div class="card feature">
+        <div class="top"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l1.2 4.2L17 8l-3.8 1.8L12 14l-1.2-4.2L7 8l3.8-1.8L12 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="kicker">Выпечка каждый день</div><div class="muted" style="font-size:13px">круассаны и десерты</div></div></div>
+        <p>Свежие позиции утром и небольшие партии в течение дня.</p>
+      </div>
+      <div class="card feature">
+        <div class="top"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19h0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="kicker">Уютное пространство</div><div class="muted" style="font-size:13px">Wi‑Fi • розетки</div></div></div>
+        <p>Можно поработать или встретиться — тихие столики и свет.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Галерея</h2>
+      <div class="muted">зал • напитки • десерты</div>
+    </div>
+    <div class="card gallery">
+      
+        <div class="gallery-grid">
+          <img class="ph span3 tall" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Интерьер кофейни">
+          <img class="ph span3 tall" src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80" alt="Бариста готовит кофе">
+          <img class="ph span2" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Кофе">
+          <img class="ph span2" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Кофе">
+          <img class="ph span2" src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?auto=format&fit=crop&w=800&q=80" alt="Десерт">
+        </div>
+        
+        <div class="ph span3 tall"></div>
+        <div class="ph span2"></div>
+        <div class="ph span2"></div>
+        <div class="ph span2"></div>
+      </div>
+      <div class="small" style="margin-top:10px">*В макете можно заменить заглушки на реальные фото.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Популярные позиции</h2>
+      <a class="btn primary" href="menu.html">Открыть меню <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="grid-3">
+      <div class="card product-card">
+        <div class="meta"><span class="tag">кофе</span><span class="price">250 ₽</span></div>
+        <div class="thumb" style="height:120px;border-radius:16px;border:1px solid var(--border);overflow:hidden"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=900&q=80" alt="Капучино"></div>
+        <h3>Капучино</h3>
+        <p>Молочная текстура, баланс и мягкая сладость.</p>
+        <a class="btn" href="menu.html">Подробнее</a>
+      </div>
+      <div class="card product-card">
+        <div class="meta"><span class="tag">хит</span><span class="price">320 ₽</span></div>
+        <div class="thumb" style="height:120px;border-radius:16px;border:1px solid var(--border);overflow:hidden"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Раф ванильный"></div>
+        <h3>Раф ванильный</h3>
+        <p>Сливочный, нежный, с лёгкой карамельной нотой.</p>
+        <a class="btn" href="menu.html">Подробнее</a>
+      </div>
+      <div class="card product-card">
+        <div class="meta"><span class="tag">десерт</span><span class="price">260 ₽</span></div>
+        <div class="thumb" style="height:120px;border-radius:16px;border:1px solid var(--border);overflow:hidden"><img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?auto=format&fit=crop&w=900&q=80" alt="Чизкейк"></div>
+        <h3>Чизкейк</h3>
+        <p>Классический вкус — идеально к фильтру или латте.</p>
+        <a class="btn" href="menu.html">Подробнее</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-title">
+      <h2>Контакты</h2>
+      <div class="muted">Напишите нам — ответим в течение дня</div>
+    </div>
+    <div class="card contact">
+      <div class="contact-wrap">
+        <div class="card contact-info">
+          <h3 style="font-family:var(--font-display)">Как нас найти</h3>
+          <div class="list">
+            <div class="item"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 0 1 18 0zM12 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Адрес</b><div class="muted">ул. Примерная, 10</div></div></div>
+            <div class="item"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Телефон</b><div class="muted">+7 (900) 000-00-00</div></div></div>
+            <div class="item"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5l3 2M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>График</b><div class="muted">Пн–Пт 8:00–21:00, Сб–Вс 9:00–22:00</div></div></div>
+          </div>
+        </div>
+
+        <div class="card form">
+          <form data-contact-form>
+            <div class="row">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" placeholder="Например, Анна" required />
+              </div>
+              <div class="field">
+                <label for="phone">Телефон или email</label>
+                <input id="phone" name="phone" placeholder="+7…" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="msg">Сообщение</label>
+              <textarea id="msg" name="msg" placeholder="Хочу забронировать столик на завтра…" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Отправить <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="small" style="margin-top:10px">Нажимая «Отправить», вы соглашаетесь на обработку данных.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <span>Brew & Bean</span>
+            <small>спешелти кофе и выпечка</small>
+          </div>
+        </div>
+        <div class="small">Кофе, который делает день лучше. Спешелти зёрна, авторские напитки и свежая выпечка каждый день.</div>
+        <div class="hr"></div>
+        <div class="small">© 2026 Brew & Bean</div>
+      </div>
+
+      <div>
+        <div class="small" style="font-weight:800;color:var(--primary);margin-bottom:8px">Навигация</div>
+        <div class="list">
+          <a href="index.html">Главная</a>
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас & контакты</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="small" style="font-weight:800;color:var(--primary);margin-bottom:8px">Контакты</div>
+        <div class="list">
+          <div class="small">ул. Примерная, 10</div>
+          <div class="small">+7 (900) 000-00-00</div>
+          <div class="small">Пн–Пт 8:00–21:00, Сб–Вс 9:00–22:00</div>
+          <div class="small muted">Соцсети: Instagram • VK • Telegram</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

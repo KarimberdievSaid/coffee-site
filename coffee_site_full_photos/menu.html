@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brew & Bean — Меню</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <span>Brew & Bean</span>
+          <small>городская кофейня</small>
+        </div>
+      </a>
+
+      <nav class="navlinks" aria-label="Навигация">
+        <a href="index.html">Главная</a>
+        <a href="menu.html" aria-current="page">Меню</a>
+        <a href="about.html">О нас & контакты</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn" href="about.html#contact"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v2M17 3v2M4 8h16M6 5h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Забронировать</a>
+        <a class="btn primary" href="menu.html">Смотреть меню <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <button class="burger" data-burger aria-label="Открыть меню">
+        ☰
+      </button>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <div class="inner">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас & контакты</a>
+        <a class="primary" href="about.html#contact">Забронировать</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card page-title">
+    <div class="pill"><span class="badge-dot" aria-hidden="true"></span><span><b>Меню</b> • популярные позиции и категории</span></div>
+    <h1>Выберите вкус на сегодня</h1>
+    <div class="filters" aria-label="Фильтры меню">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button>
+      <button class="filter" type="button" data-filter="coffee" aria-pressed="false">Кофе</button>
+      <button class="filter" type="button" data-filter="signature" aria-pressed="false">Авторские</button>
+      <button class="filter" type="button" data-filter="tea" aria-pressed="false">Чай</button>
+      <button class="filter" type="button" data-filter="dessert" aria-pressed="false">Десерты</button>
+      <button class="filter" type="button" data-filter="breakfast" aria-pressed="false">Завтраки</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="menu-grid">
+      
+  <article class="card menu-item" data-cat="coffee">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=900&q=80" alt="Эспрессо">
+    <div class="row">
+      <h3>Эспрессо</h3>
+      <span class="price">180 ₽</span>
+    </div>
+    <p>Классика: плотный вкус и быстрый заряд.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="coffee">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=900&q=80" alt="Капучино">
+    <div class="row">
+      <h3>Капучино</h3>
+      <span class="price">250 ₽</span>
+    </div>
+    <p>Молочная текстура, баланс и мягкая сладость.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="coffee">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Латте">
+    <div class="row">
+      <h3>Латте</h3>
+      <span class="price">270 ₽</span>
+    </div>
+    <p>Сливочно и мягко, отлично с сиропом.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="coffee">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1523942839745-7848d57f0d1c?auto=format&fit=crop&w=900&q=80" alt="Флэт уайт">
+    <div class="row">
+      <h3>Флэт уайт</h3>
+      <span class="price">290 ₽</span>
+    </div>
+    <p>Ярче, чем капучино: больше кофе в чашке.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="signature,coffee">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Раф ванильный">
+    <div class="row">
+      <h3>Раф ванильный</h3>
+      <span class="price">320 ₽</span>
+    </div>
+    <p>Сливочный и нежный, карамельные ноты.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="tea,signature">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=900&q=80" alt="Матча латте">
+    <div class="row">
+      <h3>Матча латте</h3>
+      <span class="price">330 ₽</span>
+    </div>
+    <p>Деликатная матча и молочная нежность.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="tea">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80" alt="Чай Эрл Грей">
+    <div class="row">
+      <h3>Чай Эрл Грей</h3>
+      <span class="price">200 ₽</span>
+    </div>
+    <p>Классический чай с бергамотом.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="signature">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1542990254-4aefb70f4f4b?auto=format&fit=crop&w=900&q=80" alt="Горячий шоколад">
+    <div class="row">
+      <h3>Горячий шоколад</h3>
+      <span class="price">310 ₽</span>
+    </div>
+    <p>Густой, ароматный, для сладкоежек.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="dessert,breakfast">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1509440159598-8b4f1d3d2e50?auto=format&fit=crop&w=900&q=80" alt="Круассан">
+    <div class="row">
+      <h3>Круассан</h3>
+      <span class="price">190 ₽</span>
+    </div>
+    <p>С маслом, свежая выпечка каждое утро.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="dessert">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?auto=format&fit=crop&w=900&q=80" alt="Чизкейк">
+    <div class="row">
+      <h3>Чизкейк</h3>
+      <span class="price">260 ₽</span>
+    </div>
+    <p>Классический, идеально к фильтру.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="breakfast">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Овсянка с ягодами">
+    <div class="row">
+      <h3>Овсянка с ягодами</h3>
+      <span class="price">290 ₽</span>
+    </div>
+    <p>Тёплый завтрак: овсянка, мёд, ягоды.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+
+  <article class="card menu-item" data-cat="breakfast">
+    <div class="thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=900&q=80" alt="Сэндвич индейка">
+    <div class="row">
+      <h3>Сэндвич индейка</h3>
+      <span class="price">340 ₽</span>
+    </div>
+    <p>Сытный перекус: индейка, сыр, соус.</p>
+    <a class="btn" href="about.html#contact">Заказать/забронировать</a>
+  </article>
+  
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="card" style="padding:16px">
+      <div class="section-title" style="margin:0 0 8px">
+        <h2>Нужно помочь с выбором?</h2>
+        <a class="btn primary" href="about.html#contact">Написать нам <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="muted">Бариста подскажет вкус по вашим предпочтениям: кислинка/шоколад/орехи, крепче или мягче.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <span>Brew & Bean</span>
+            <small>спешелти кофе и выпечка</small>
+          </div>
+        </div>
+        <div class="small">Кофе, который делает день лучше. Спешелти зёрна, авторские напитки и свежая выпечка каждый день.</div>
+        <div class="hr"></div>
+        <div class="small">© 2026 Brew & Bean</div>
+      </div>
+
+      <div>
+        <div class="small" style="font-weight:800;color:var(--primary);margin-bottom:8px">Навигация</div>
+        <div class="list">
+          <a href="index.html">Главная</a>
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас & контакты</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="small" style="font-weight:800;color:var(--primary);margin-bottom:8px">Контакты</div>
+        <div class="list">
+          <div class="small">ул. Примерная, 10</div>
+          <div class="small">+7 (900) 000-00-00</div>
+          <div class="small">Пн–Пт 8:00–21:00, Сб–Вс 9:00–22:00</div>
+          <div class="small muted">Соцсети: Instagram • VK • Telegram</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
